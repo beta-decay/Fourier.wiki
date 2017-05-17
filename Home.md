@@ -53,10 +53,22 @@ Will output `31`. Be warned, however, Fourier does not factor in operator preced
 
 Will *not* output `55` but will instead treat the calculation as `((5*3)+8)*10` and output `230`.
 
+Two handy functions in Fourier are `^` and `v`. `^` increments the accumulator by one and `v` decrements the accumulator by one.
+
 ## Variables
 
 Variables in Fourier are named using single characters. You must not use built-in function names as variables or you will be thrown a Value Error. To store the value of the accumulator in a variable, you must use `~X` where X is a character of your choosing. To call the variable later and set the accumulator to the value of the variable, you simply type that character `X`. If you have not previously defined that variable, it is initialised to zero.
 
 ## Loops
 
-*Coming soon*
+There is one type of loop in Fourier and is used by using brackets, `()`. When the loop first starts, it stores the value of the accumulator at that point as a sort of exit requirement. It will keep repeating the code inside the brackets until the accumulator at the end of the code inside the loop equals the exit requirement.
+
+This means that it is quite easier to set up a for loop:
+
+ ``10(io` `^~i)``
+
+[**Try it on FourIDE!**](https://beta-decay.github.io/editor/?code=MTAoaW9gIGBefmkp)
+
+First of all, the code sets the exit requirement to 10, and then starts the loop. Inside the loop, the value of `i` is printed, then a space is outputted, then `i` is incremented. By the end of the loop, the accumulator is equal to `i`, so when `i` equals 10, the exit requirement the loop exits.
+
+Later, when we cover if statements, we can see how to construct a while loop.
