@@ -36,3 +36,27 @@ To output something, there are three different methods:
  - `` `x` ``: any string between a pair of backticks will be output (`` `Hello World` `` will output `Hello World`)
 
 Since the third output method is relatively new, you may not see it used as often as the top two.
+
+## Operations in Fourier
+
+Fourier supports most basic maths operations: `+`, `-`, `*`, `/`, `%`, `P` (to the power of) and `L` (log to the base 10 of). These work almost like normal:
+
+ `12*2+7o`
+
+[**Try it on FourIDE!**](https://beta-decay.github.io/editor/?code=MTIqMis3bw)
+
+Will output `31`. Be warned, however, Fourier does not factor in operator precedence (BODMAS/PEMDAS), so:
+
+ `5*3+8*10o`
+
+[**Try it on FourIDE!**](https://beta-decay.github.io/editor/?code=NSozKzgqMTBv)
+
+Will *not* output `55` but will instead treat the calculation as `((5*3)+8)*10` and output `230`.
+
+## Variables
+
+Variables in Fourier are named using single characters. You must not use built-in function names as variables or you will be thrown a Value Error. To store the value of the accumulator in a variable, you must use `~X` where X is a character of your choosing. To call the variable later and set the accumulator to the value of the variable, you simply type that character `X`. If you have not previously defined that variable, it is initialised to zero.
+
+## Loops
+
+*Coming soon*
